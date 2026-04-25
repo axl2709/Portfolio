@@ -1,0 +1,679 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!--=============== FAVICON ===============-->
+    <link rel="apple-touch-icon" sizes="180x180" href="assets/favicons/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="assets/favicons/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="assets/favicons/favicon-16x16.png">
+    <link rel="manifest" href="assets/favicons/site.webmanifest">
+    <link rel="mask-icon" href="assets/favicons/safari-pinned-tab.svg" color="#5bbad5">
+    <link rel="shortcut icon" href="assets/favicons/favicon.ico">
+    <meta name="msapplication-TileColor" content="#da532c">
+    <meta name="msapplication-config" content="assets/favicons/browserconfig.xml">
+    <meta name="theme-color" content="#ef4444">
+
+    <!--=============== BOXICONS ===============-->
+    <link href='https://unpkg.com/boxicons@2.1.2/css/boxicons.min.css' rel='stylesheet'>
+
+    <!--=============== SWIPER CSS ===============-->
+    <link rel="stylesheet" href="assets/css/swiper-bundle.min.css">
+
+    <!--=============== CSS ===============-->
+    <link rel="stylesheet" href="assets/css/styles.css">
+
+    <title> Axel Solís | Portfolio </title>
+</head>
+
+<body>
+    <!--=============== HEADER ===============-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">Axel</a>
+
+            <div class="nav__menu">
+                <ul class="nav__list">
+                    <li class="nav__item ">
+                        <a href="#home" class="nav__link">
+                            <i class='bx bx-home'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item ">
+                        <a href="#about" class="nav__link">
+                            <i class='bx bx-user'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#skills" class="nav__link">
+                            <i class='bx bx-book'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#work" class="nav__link">
+                            <i class='bx bx-briefcase-alt-2'></i>
+                        </a>
+                    </li>
+
+                    <li class="nav__item">
+                        <a href="#contact" class="nav__link">
+                            <i class='bx bx-message-square-dots'></i>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+
+            <!--=============== theme change button ===============-->
+            <i class='bx bx-moon change-theme change-theme-button' id="theme-button"></i>
+
+        </nav>
+    </header>
+
+    <!--=============== MAIN ===============-->
+    <main class="main">
+        <!--=============== HOME ===============-->
+        <section class="home section" id="home">
+            <div class="home__container container grid">
+                <div class="home__data">
+                    <span class="home__greeting">Hola, soy</span>
+                    <h1 class="home__name">Axel Solís</h1>
+                    <h3 class="home__education">Desarrollador en formación | Java & Web</h3>
+
+                    <div class="home__button">
+                        <a href="https://github.com/axl2709" target="_blank" class="button button--ghost">
+                            GitHub
+                        </a>
+
+                        <a href="#work" class="button">Ver proyectos</a>
+                    </div>
+                </div>
+
+                <div class="home__handle">
+                    <img src="assets/img/axel-avatar.png" alt="Avatar de Axel Solís" class="home__img">
+                </div>
+
+                <div class="home__social">
+                    <a href="https://github.com/axl2709" target="_blank" class="home__social-link" aria-label="GitHub de Axel">
+                        <i class='bx bxl-github'></i>
+                    </a>
+                    <a href="https://github.com/axl2709/Lava_Car" target="_blank" class="home__social-link" aria-label="Repositorio Lava Car">
+                        <i class='bx bxl-java'></i>
+                    </a>
+                    <a href="https://github.com/axl2709/axl2709" target="_blank" class="home__social-link" aria-label="Repositorio de perfil">
+                        <i class='bx bx-code-alt'></i>
+                    </a>
+                </div>
+
+                <a href="#about" class="home__scroll">
+                    <i class='bx bx-mouse home__scroll-icon'></i>
+                    <span class="home__scroll-name">Ver más</span>
+                </a>
+            </div>
+        </section>
+
+        <!--=============== ABOUT ===============-->
+        <section class="about section" id="about">
+            <span class="section__subtitle">Mi intro</span>
+            <h2 class="section__title">Sobre mí</h2>
+
+            <div class="about__container container grid">
+                <img src="assets/img/axel-avatar.png" alt="Axel Solís" class="about__img">
+
+                <div class="about__data">
+                    <div class="about__info">
+                        <div class="about__box">
+                            <i class='bx bx-award about__icon'></i>
+                            <h3 class="about__title">Ubicación</h3>
+                            <span class="about__subtitle">Costa Rica</span>
+                        </div>
+                        <div class="about__box">
+                            <i class='bx bx-briefcase-alt about__icon'></i>
+                            <h3 class="about__title">Repos</h3>
+                            <span class="about__subtitle">2 públicos</span>
+                        </div>
+                        <div class="about__box">
+                            <i class='bx bxl-github about__icon'></i>
+                            <h3 class="about__title">GitHub</h3>
+                            <span class="about__subtitle">@axl2709</span>
+                        </div>
+                    </div>
+
+                    <p class="about__description">
+                        Soy Axel Solís, desarrollador en formación de Costa Rica. Me interesa crear proyectos
+                        simples, útiles y bien organizados, combinando bases web con Java y control de versiones.
+                        "Simplicity is the soul of efficiency."
+                    </p>
+
+                    <a href="#contact" class="button about__button-contact">Contactar</a>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== SKILLS ===============-->
+        <section class="skills section" id="skills">
+            <span class="section__subtitle">Mis habilidades</span>
+            <h2 class="section__title">Tecnologías</h2>
+
+            <div class="skills__container container grid">
+                <div class="skills__content">
+                    <h3 class="skills__title">Desarrollo web</h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">HTML</h3>
+                                    <span class="skills__level">Base sólida</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">CSS/SCSS</h3>
+                                    <span class="skills__level">Base sólida</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Javascript</h3>
+                                    <span class="skills__level">En práctica</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Bootstrap</h3>
+                                    <span class="skills__level">Básico</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Git</h3>
+                                    <span class="skills__level">Intermedio</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">GitHub</h3>
+                                    <span class="skills__level">Activo</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills__content">
+                    <h3 class="skills__title">Programación y datos</h3>
+
+                    <div class="skills__box">
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Java</h3>
+                                    <span class="skills__level">Proyecto público</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Python</h3>
+                                    <span class="skills__level">En práctica</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">MySQL</h3>
+                                    <span class="skills__level">Base sólida</span>
+                                </div>
+                            </div>
+
+                        </div>
+                        <div class="skills__group">
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">POO</h3>
+                                    <span class="skills__level">En progreso</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Repositorios</h3>
+                                    <span class="skills__level">GitHub</span>
+                                </div>
+                            </div>
+
+                            <div class="skills__data">
+                                <i class='bx bxs-badge-check'></i>
+
+                                <div>
+                                    <h3 class="skills__name">Código limpio</h3>
+                                    <span class="skills__level">Aprendiendo</span>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+                </div>
+        </section>
+
+        <!--=============== SERVICES ===============-->
+        <section class="services section">
+            <span class="section__subtitle">En qué trabajo</span>
+            <h2 class="section__title">Áreas de interés</h2>
+
+            <div class="services__container container grid">
+                <div class="services__card">
+                    <div class="serv">
+                        <h3 class="services__title">Desarrollo <br> Web</h3>
+
+                        <span class="services__button">
+                            Ver más <i class='bx bx-right-arrow services__icon'></i>
+                        </span>
+                    </div>
+
+
+                    <div class="services__modal">
+                        <div class="services__modal-content">
+                            <i class='bx bx-x services__modal-close'></i>
+
+                            <h3 class="services__modal-title">Desarrollo Web</h3>
+
+                            <p class="services__modal-description">
+                                Construyo interfaces simples y claras usando HTML, CSS, JavaScript y Bootstrap.
+                            </p>
+
+                            <ul class="services__modal-list">
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Estructura semántica con HTML.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Estilos responsivos con CSS.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Interacciones con JavaScript.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Control de versiones con Git.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Publicación y documentación en GitHub.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__card">
+                    <h3 class="services__title">Aplicaciones <br> Java</h3>
+
+                    <span class="services__button">
+                        Ver más <i class='bx bx-right-arrow services__icon'></i>
+                    </span>
+
+                    <div class="services__modal">
+                        <div class="services__modal-content">
+                            <i class='bx bx-x services__modal-close'></i>
+
+                            <h3 class="services__modal-title">Aplicaciones Java</h3>
+
+                            <p class="services__modal-description">
+                                Mi repositorio Lava_Car muestra práctica con Java y organización de código.
+                            </p>
+
+                            <ul class="services__modal-list">
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Lógica de aplicación en Java.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Organización por clases.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Flujo básico de datos.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Lectura y mantenimiento de código.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Mejora continua del proyecto.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="services__card">
+                    <h3 class="services__title">Perfil <br> GitHub</h3>
+
+                    <span class="services__button">
+                        Ver más <i class='bx bx-right-arrow services__icon'></i>
+                    </span>
+
+                    <div class="services__modal">
+                        <div class="services__modal-content">
+                            <i class='bx bx-x services__modal-close'></i>
+
+                            <h3 class="services__modal-title">Perfil GitHub</h3>
+
+                            <p class="services__modal-description">
+                                Mantengo mi actividad y proyectos públicos en GitHub como vitrina de aprendizaje.
+                            </p>
+
+                            <ul class="services__modal-list">
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Perfil público: @axl2709.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Repositorio de perfil personal.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Repositorios públicos actualizados.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Documentación como parte del proceso.
+                                    </p>
+                                </li>
+
+                                <li class="services__modal-item">
+                                    <i class='bx bx-check-circle'></i>
+                                    <p class="services__modal-info">
+                                        Enfoque en simplicidad y eficiencia.
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!--=============== WORK ===============-->
+        <section class="work section" id="work">
+            <span class="section__subtitle">Mi portfolio</span>
+            <h2 class="section__title">Proyectos recientes</h2>
+
+            <div class="work__filters">
+                <span class="work__item active-work" data-filter='all'>Todo</span>
+                <span class=" work__item" data-filter='.java'>Java</span>
+                <span class=" work__item" data-filter='.colaboracion'>Colaboración</span>
+                <span class=" work__item" data-filter='.perfil'>Perfil</span>
+            </div>
+
+            <div class="work__container container grid">
+                <div class="work__card mix java github">
+                    <img src="assets/img/work1.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Lava_Car</h3>
+                    <p class="work__description">Proyecto público en Java para practicar lógica y estructura de aplicación.</p>
+
+                    <a href="https://github.com/axl2709/Lava_Car" target="_blank" class="work__button">
+                        Ver repositorio <i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+                <div class="work__card mix perfil github">
+                    <img src="assets/img/work2.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">axl2709</h3>
+                    <p class="work__description">Repositorio de perfil con la presentación pública de Axel Solís.</p>
+
+                    <a href="https://github.com/axl2709/axl2709" target="_blank" class="work__button">
+                        Ver repositorio <i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+                <div class="work__card mix java colaboracion">
+                    <img src="assets/img/work3.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Pastoral Social ONG</h3>
+                    <p class="work__description">Proyecto colaborativo en Java dentro del repositorio jess-devs/Pastoral-Social-ONG.</p>
+
+                    <a href="https://github.com/jess-devs/Pastoral-Social-ONG" target="_blank" class="work__button">
+                        Ver colaboración <i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+                <div class="work__card mix colaboracion">
+                    <img src="assets/img/work4.jpg" alt="" class="work__img">
+
+                    <h3 class="work__title">Sistema Nómina</h3>
+                    <p class="work__description">Colaboración pública en el repositorio aedgell555/Sistema-nomina.</p>
+
+                    <a href="https://github.com/aedgell555/Sistema-nomina" target="_blank" class="work__button">
+                        Ver colaboración <i class='bx bx-right-arrow work__icon'></i>
+                    </a>
+                </div>
+
+            </div>
+        </section>
+
+        <!--=============== CONTACT ===============-->
+        <section class="contact section" id="contact">
+            <span class="section__subtitle">Contacto</span>
+            <h3 class="section__title">Hablemos</h3>
+
+            <div class="contact__container container grid">
+                <div class="contact__content">
+                    <h3 class="contact__title contact__title-info">Encuéntrame</h3>
+
+                    <div class="contact__info">
+                        <div class="contact__card">
+                            <i class='bx bxl-github contact__card-icon'></i>
+                            <h3 class="contact__card-title">GitHub</h3>
+                            <span class="contact__card-data">@axl2709</span>
+
+                            <a href="https://github.com/axl2709" target="_blank" class="contact__button">
+                                Abrir perfil <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class='bx bx-code-alt contact__card-icon'></i>
+                            <h3 class="contact__card-title">Repositorio</h3>
+                            <span class="contact__card-data">Lava_Car</span>
+
+                            <a href="https://github.com/axl2709/Lava_Car" target="_blank"
+                                class="contact__button">
+                                Ver código <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+
+                        <div class="contact__card">
+                            <i class='bx bx-map contact__card-icon'></i>
+                            <h3 class="contact__card-title">Ubicación</h3>
+                            <span class="contact__card-data">Costa Rica</span>
+
+                            <a href="https://github.com/axl2709?tab=repositories" target="_blank" class="contact__button">
+                                Ver repos <i class='bx bx-right-arrow contact__button-icon'></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact__content">
+                    <h3 class="contact__title contact__title-form">Escríbeme un mensaje</h3>
+
+                    <form action="" class="contact__form">
+                        <div class="contact__form-div">
+                            <label for="" class="contact__form-tag">Nombre</label>
+                            <input type="text" placeholder="Tu nombre" class="contact__form-input">
+                        </div>
+
+                        <div class="contact__form-div">
+                            <label for="" class="contact__form-tag">Correo</label>
+                            <input type="text" placeholder="Tu correo" class="contact__form-input">
+                        </div>
+
+                        <div class="contact__form-div contact__form-area">
+                            <label for="" class="contact__form-tag">Mensaje</label>
+                            <textarea name="" id="" cols="30" rows="10" placeholder="Escribe tu mensaje"
+                                class="contact__form-input "></textarea>
+                        </div>
+
+
+                        <button class="button">
+                            Enviar mensaje
+                        </button>
+                    </form>
+
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <!--=============== FOOTER ===============-->
+    <footer class="footer">
+        <div class="footer__container container">
+            <h1 class="footer__title">Axel Solís</h1>
+
+            <ul class="footer__list">
+
+                <li class="footer__item">
+                    <a href="#" class="footer__link">Inicio</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#about" class="footer__link">Sobre mí</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#skills" class="footer__link">Habilidades</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#work" class="footer__link">Proyectos</a>
+                </li>
+                <li class="footer__item">
+                    <a href="#contact" class="footer__link">Contacto</a>
+                </li>
+            </ul>
+
+            <ul class="footer__social">
+                <li class="footer__social-item">
+                    <a href="https://github.com/axl2709" target="_blank" class="footer__social-link" aria-label="GitHub">
+                        <i class='bx bxl-github footer__social-icon'></i>
+                    </a>
+                </li>
+                <li class="footer__social-item">
+                    <a href="https://github.com/axl2709/Lava_Car" target="_blank" class="footer__social-link" aria-label="Lava Car">
+                        <i class='bx bxl-java footer__social-icon'></i>
+                    </a>
+                </li>
+                <li class="footer__social-item">
+                    <a href="https://github.com/axl2709/axl2709" target="_blank" class="footer__social-link" aria-label="Repositorio de perfil">
+                        <i class='bx bx-code-alt footer__social-icon'></i>
+                    </a>
+                </li>
+                <li class="footer__social-item">
+                    <a href="https://github.com/axl2709?tab=repositories" target="_blank" class="footer__social-link" aria-label="Repositorios">
+                        <i class='bx bx-folder-open footer__social-icon'></i>
+                    </a>
+                </li>
+            </ul>
+
+            <span class="footer__copy">
+                &#169; 2026 Axel Solís. Todos los derechos reservados.
+            </span>
+        </div>
+    </footer>
+
+    <!--=============== SCROLLREVEAL ===============-->
+
+    <!-- <script src="assets/js/scrollreveal.min.js"></script> -->
+    <script src="https://unpkg.com/scrollreveal/dist/scrollreveal.min.js"></script>
+
+    <!--=============== SWIPER JS ===============-->
+    <script src="assets/js/swiper-bundle.min.js"></script>
+
+    <!--=============== MIXITUP FILTER ===============-->
+    <script src="assets/js/mixitup.min.js"></script>
+
+    <!--=============== MAIN JS ===============-->
+    <script src="assets/js/main.js"></script>
+</body>
+
+</html>
